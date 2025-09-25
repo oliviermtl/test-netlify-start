@@ -16,6 +16,12 @@ const config = defineConfig({
     viteReact(),
     netlify(),
   ],
+  ssr: {
+    noExternal: ['react-datepicker'],
+  },
+  optimizeDeps: {
+    include: ['react-datepicker'],
+  },
 })
 
 export default config
